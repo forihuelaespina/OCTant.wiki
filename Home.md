@@ -16,3 +16,5 @@ Our first initial goal is the segmentation of OCT images under pathological cond
 * Instituto Nacional de Astrofísica, Óptica y Electrónica (INAOE)
     * Dr. Felipe Orihuela-Espina (Co-I)
     * MSc. Arlem Aleida Castillo Avila (Programmer)
+    * MSc. Patrick Heyer Wollenberg (Programmer)
+
