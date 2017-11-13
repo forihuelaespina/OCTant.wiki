@@ -6,10 +6,6 @@ The project intend to provide small tools for the analysis of OCT that address s
 
 Our first initial goal is the segmentation of OCT images under pathological conditions.
 
-* [Participants](#Participants)
-* [Platform](#Platform)
-
-
 
 # Participants
 
