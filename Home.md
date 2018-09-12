@@ -9,14 +9,15 @@ Our first initial goal is the segmentation of OCT images under pathological cond
 
 # Participants
 
-* Instituto de Oftalmología Conde de Valenciana
-    * Dr. Rodrigo Matsui (Co-PI)
-    * Dr. Ulises de Dios (Registrar)
-
 * Instituto Nacional de Astrofísica, Óptica y Electrónica (INAOE)
     * Dr. Felipe Orihuela-Espina (Co-PI, software architect, programmer)
     * MSc. Arlem Aleida Castillo Avila (Programmer)
     * MSc. Patrick Heyer Wollenberg (Programmer)
+
+* Instituto de Oftalmología Conde de Valenciana
+    * Dr. Rodrigo Matsui (Co-PI)
+    * Dr. Ulises de Dios (Registrar)
+
 
 # Platform
 
