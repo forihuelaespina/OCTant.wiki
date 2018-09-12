@@ -10,11 +10,11 @@ Our first initial goal is the segmentation of OCT images under pathological cond
 # Participants
 
 * Instituto de Oftalmología Conde de Valenciana
-    * Dr. Rodrigo Matsui (PI)
+    * Dr. Rodrigo Matsui (Co-PI)
     * Dr. Ulises de Dios (Registrar)
 
 * Instituto Nacional de Astrofísica, Óptica y Electrónica (INAOE)
-    * Dr. Felipe Orihuela-Espina (Co-I)
+    * Dr. Felipe Orihuela-Espina (Co-PI, software architect, programmer)
     * MSc. Arlem Aleida Castillo Avila (Programmer)
     * MSc. Patrick Heyer Wollenberg (Programmer)
 
@@ -29,7 +29,7 @@ We are no experts on large software engineering projects (and in any case this i
 Keeping the above in mind, we have opted for;
 
 * **Programming language**:  [Python 3.6.3](https://www.python.org/downloads/)
-* **IDE**: [Eclipse/PyDev](http://www.pydev.org/)
+* **IDE**: [Eclipse/PyDev](http://www.pydev.org/) or [PyZo](http://www.pyzo.org/) 
 * **Documentation**:
     * **Architecture**; [Eclipse/Papyrus](https://www.eclipse.org/papyrus/)
     * **Technical**: [Sphinx](http://www.sphinx-doc.org/en/stable/) and [ReadTheDocs](https://readthedocs.org/)
